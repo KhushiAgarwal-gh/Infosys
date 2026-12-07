@@ -46,4 +46,3 @@ add_points(10)
 add_points(5)
 print("Final score",score)
 
-

@@ -26,3 +26,5 @@ for i in s.split():
         d[i]=1
 
 print(d)
+
+
